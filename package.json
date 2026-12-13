@@ -31,12 +31,12 @@
   },
   "dependencies": {
     "@kud/ink-markdown": "0.3.3",
-    "@kud/jira": "0.7.1"
+    "@kud/jira": "0.8.1"
   },
   "devDependencies": {
     "@kud/cli-testing": "0.1.0",
     "@kud/ink-ui": "0.47.0",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/react": "19.3.3",
     "ink": "8.0.0",
     "ink-testing-library": "4.0.0",
