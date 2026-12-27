@@ -35,7 +35,7 @@
   },
   "devDependencies": {
     "@kud/cli-testing": "0.1.0",
-    "@kud/ink-ui": "0.48.0",
+    "@kud/ink-ui": "0.50.1",
     "@types/node": "26.6.12",
     "@types/react": "19.3.4",
     "ink": "8.0.0",
